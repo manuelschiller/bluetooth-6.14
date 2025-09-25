@@ -1,5 +1,6 @@
 KVER ?= $(shell uname -r)
 obj-m += btusb.o
+obj-m += btrtl.o
 obj-m += ath3k.o
  
 all:
